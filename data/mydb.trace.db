@@ -1,0 +1,32 @@
+2026-01-11 20:11:39.480973+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "\000d\000a    create table [*]User (\000d\000a        id varchar(255) not null,\000d\000a        name varchar(255),\000d\000a        primary key (id)\000d\000a    )"; expected "identifier"; SQL statement:
+
+    create table User (
+        id varchar(255) not null,
+        name varchar(255),
+        primary key (id)
+    ) [42001-232]
+2026-01-11 20:11:39.488982+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "\000d\000a    alter table if exists Background \000d\000a       add constraint FK80tg479fwywlmxw9ake3llaot \000d\000a       foreign key (user_id) \000d\000a       references [*]User"; expected "identifier"; SQL statement:
+
+    alter table if exists Background 
+       add constraint FK80tg479fwywlmxw9ake3llaot 
+       foreign key (user_id) 
+       references User [42001-232]
+2026-01-11 20:11:39.498971+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "\000d\000a    alter table if exists Menu \000d\000a       add constraint FKfqvgk8l8ltgryo34pm3ucojkt \000d\000a       foreign key (user_id) \000d\000a       references [*]User"; expected "identifier"; SQL statement:
+
+    alter table if exists Menu 
+       add constraint FKfqvgk8l8ltgryo34pm3ucojkt 
+       foreign key (user_id) 
+       references User [42001-232]
+2026-01-11 20:11:39.506976+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "\000d\000a    alter table if exists user_style \000d\000a       add constraint FK594h6lculdtknlgupjhxo7e0 \000d\000a       foreign key (user_id) \000d\000a       references [*]User"; expected "identifier"; SQL statement:
+
+    alter table if exists user_style 
+       add constraint FK594h6lculdtknlgupjhxo7e0 
+       foreign key (user_id) 
+       references User [42001-232]
+2026-01-11 20:11:39.610197+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "insert into [*]User (name,id) values (?,?)"; expected "identifier"; SQL statement:
+insert into User (name,id) values (?,?) [42001-232]
